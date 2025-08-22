@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:blue;
+}
+
+
+.nome{
+    color : #ff0000;
+    background-color:aquamarine;
+    padding: 10px;
+    font-size: 50px;
+    margin-block: 30px;
+    text-align: center;
+}
+
+.name{
+    color :aqua;
+    background-color :azure;
+    padding: 10px;
+}
+
+.nome1{
+    color:aquamarine;
+    background-color:blueviolet;
+    padding: 10px;
+}
+
+.nome2{
+    color:bisque;
+    background-color:black;
+    padding: 10px;
+}
+.labubu{
+    padding: 10px;
+    font-size: 100px;
+    text-align: center;
+}
